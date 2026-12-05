@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://new-collection-shopp.vercel.app/" <img src="assets/images/favicon.png" alt="New Collection Shopping Monogram" width="88" height="88" />/>
+<img src="assets/images/favicon.png" alt="New Collection Shopping Monogram" width="88" height="88" />
 
   <h1>NEW COLLECTION SHOPPING</h1>
 
