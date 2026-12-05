@@ -11,6 +11,7 @@
   <p>
     Contemporary Indian jewellery inspired by heritage — crafted slowly, presented in a minimal editorial storefront.
   </p>
+  https://new-collection-shopp.vercel.app/
 
   <p>
     <img src="https://img.shields.io/badge/HTML5-Semantic-2a221b?style=flat-square" alt="HTML5" />
