@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="New Collection Shopping — timeless Indian jewellery, crafted with intention."
+  />
+  <meta property="og:title" content="New Collection Shopping — Jewellery with a quiet soul" />
+  <meta
+    property="og:description"
+    content="Contemporary jewellery inspired by Indian heritage, crafted slowly and designed to be remembered."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/hero.jpg" />
+  <meta name="theme-color" content="#241d17" />
+
+  <title>New Collection Shopping — Jewellery with a quiet soul</title>
+
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/images/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- PRELOADER -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-brand">NEW COLLECTION SHOPPING</span>
+      <span class="loader-line"></span>
+      <span class="loader-subtitle">JEWELS</span>
+    </div>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#home" class="logo" aria-label="New Collection Shopping Home">
+        <img src="assets/images/logo.png" alt="New Collection Shopping" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#collection">Collection</a>
+        <a href="#shop">Shop</a>
+        <a href="#story">Story</a>
+        <a href="#craft">Film</a>
+        <a href="#journal">Journal</a>
+        <a
+          href="https://www.instagram.com/newcollectionshopping?stkn=MXhoMG1vdzB0OW9kNw%3D%3D"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Instagram
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="header-contact js-open-enquiry"
+          data-enquiry-subject="General Enquiry"
+        >
+          Enquire
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <div class="mobile-menu-header">
+        <span>MENU</span>
+      </div>
+
+      <nav aria-label="Mobile navigation">
+        <a href="#collection" data-index="01">New Collection</a>
+        <a href="#shop" data-index="02">Shop</a>
+        <a href="#story" data-index="03">Our Story</a>
+        <a href="#craft" data-index="04">Craft Film</a>
+        <a href="#journal" data-index="05">Journal</a>
+        <a
+          href="https://www.instagram.com/newcollectionshopping?stkn=MXhoMG1vdzB0OW9kNw%3D%3D"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-index="06"
+        >
+          Instagram
+        </a>
+        <a
+          href="#contact"
+          class="js-open-enquiry"
+          data-enquiry-subject="General Enquiry"
+          data-index="07"
+        >
+          Enquire
+        </a>
+      </nav>
+
+      <div class="mobile-menu-footer">
+        <span>Made in India</span>
+        <span>© 2026 New Collection Shopping</span>
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-image-wrapper">
+        <img
+          src="assets/images/hero.jpg"
+          alt="New Collection Shopping pearl and gold jhumka jewellery"
+          class="hero-image"
+        />
+        <div class="hero-image-overlay"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow reveal">
+          <span>EST. 2026 · INDIA</span>
+        </div>
+
+        <h1 class="hero-title">
+          Jewellery
+          <em>with a</em>
+          quiet soul.
+        </h1>
+
+        <p class="hero-description reveal">
+          Contemporary jewellery inspired by Indian heritage, crafted slowly
+          and designed to be remembered.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#collection" class="hero-link magnetic">
+            Explore new collection
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <a href="#intro" class="hero-bottom" aria-label="Scroll to philosophy">
+        <span>Scroll</span>
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro section" id="intro">
+      <div class="container">
+        <div class="intro-label reveal">THE PHILOSOPHY</div>
+
+        <div class="intro-content">
+          <h2 class="reveal">
+            Jewellery should not
+            <span>shout.</span>
+          </h2>
+
+          <p class="intro-copy reveal">
+            It should become part of you. A quiet detail that catches the
+            light, holds a memory and feels entirely your own.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 · BRAND FILM -->
+    <section
+      class="brand-film"
+      id="craft"
+      aria-label="New Collection Shopping jewellery film"
+    >
+      <div class="brand-film-content">
+        <div class="brand-film-top">
+          <span class="section-number reveal">01</span>
+          <span class="brand-film-eyebrow reveal">THE ATELIER FILM</span>
+        </div>
+
+        <h2 class="reveal">
+          Made slowly.
+          <em>Worn forever.</em>
+        </h2>
+
+        <div class="brand-film-divider reveal"></div>
+
+        <p class="reveal">
+          A closer look at the weave, weight, and quiet radiance behind our
+          latest handcrafted mangalsutra &amp; stud sets.
+        </p>
+
+        <a href="#collection" class="brand-film-link magnetic reveal">
+          Explore the collection
+          <span aria-hidden="true">↗</span>
+        </a>
+
+        <div class="brand-film-meta">
+          <span>NEW COLLECTION SHOPPING</span>
+          <span>CRAFT · CULTURE · FORM</span>
+        </div>
+      </div>
+
+      <div class="brand-film-media">
+        <div class="brand-film-stage">
+          <div class="brand-film-video-frame">
+            <video
+              id="brandFilmVideo"
+              class="brand-film-video"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="auto"
+              poster="assets/images/collection-02.jpg"
+            >
+              <source
+                src="assets/videos/new-collection-film.mp4"
+                type="video/mp4"
+              />
+            </video>
+
+            <div class="brand-film-video-overlay"></div>
+
+            <div class="video-hud">
+              <div class="video-hud-top">
+                <span class="video-badge">FILM 01</span>
+                <button
+                  type="button"
+                  class="video-control-btn"
+                  id="filmSoundBtn"
+                  aria-label="Unmute film audio"
+                >
+                  Sound Off
+                </button>
+              </div>
+
+              <div class="video-hud-bottom">
+                <div class="video-caption-row">
+                  <span>THE HEIRLOOM SILHOUETTE</span>
+                  <button
+                    type="button"
+                    class="video-control-btn"
+                    id="filmToggleBtn"
+                    aria-label="Pause film"
+                  >
+                    Pause
+                  </button>
+                </div>
+                <div class="video-progress" aria-hidden="true">
+                  <span class="video-progress-bar" id="filmProgressBar"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · NEW COLLECTION -->
+    <section class="collection section" id="collection">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-number reveal">02</div>
+
+          <div>
+            <span class="section-label reveal">NEW COLLECTION</span>
+            <h2 class="section-title reveal">
+              Pieces for
+              <em>every moment.</em>
+            </h2>
+          </div>
+        </div>
+
+        <div class="collection-grid">
+          <article class="collection-item reveal" data-piece="quiet-gold">
+            <button
+              type="button"
+              class="image-frame js-open-piece"
+              data-piece="quiet-gold"
+              aria-label="View Quiet Gold details"
+            >
+              <img
+                src="assets/images/collection-01.jpg"
+                alt="Quiet Gold everyday mangalsutra and floral stud set"
+                loading="lazy"
+              />
+              <div class="image-overlay">
+                <span>View</span>
+              </div>
+            </button>
+
+            <div class="collection-info">
+              <div>
+                <span class="collection-category">01 / EVERYDAY</span>
+                <h3>Quiet Gold</h3>
+                <p class="collection-subtitle">
+                  Black-bead strand &amp; floral studs
+                </p>
+              </div>
+              <button
+                type="button"
+                class="collection-arrow js-open-piece"
+                data-piece="quiet-gold"
+                aria-label="Open Quiet Gold details"
+              >
+                ↗
+              </button>
+            </div>
+          </article>
+
+          <article class="collection-item collection-item-featured reveal" data-piece="heirloom-edit">
+            <button
+              type="button"
+              class="image-frame js-open-piece"
+              data-piece="heirloom-edit"
+              aria-label="View The Heirloom Edit details"
+            >
+              <img
+                src="assets/images/collection-02.jpg"
+                alt="The Heirloom Edit long gold mangalsutra with ruby motif"
+                loading="lazy"
+              />
+              <div class="image-overlay">
+                <span>View</span>
+              </div>
+            </button>
+
+            <div class="collection-info">
+              <div>
+                <span class="collection-category">02 / STATEMENT</span>
+                <h3>The Heirloom Edit</h3>
+                <p class="collection-subtitle">
+                  Carved medallion &amp; ruby-center drops
+                </p>
+              </div>
+              <button
+                type="button"
+                class="collection-arrow js-open-piece"
+                data-piece="heirloom-edit"
+                aria-label="Open The Heirloom Edit details"
+              >
+                ↗
+              </button>
+            </div>
+          </article>
+
+          <article class="collection-item reveal" data-piece="after-dusk">
+            <button
+              type="button"
+              class="image-frame js-open-piece"
+              data-piece="after-dusk"
+              aria-label="View After Dusk details"
+            >
+              <img
+                src="assets/images/collection-03.jpg"
+                alt="After Dusk peacock stone-studded necklace and earrings"
+                loading="lazy"
+              />
+              <div class="image-overlay">
+                <span>View</span>
+              </div>
+            </button>
+
+            <div class="collection-info">
+              <div>
+                <span class="collection-category">03 / OCCASION</span>
+                <h3>After Dusk</h3>
+                <p class="collection-subtitle">
+                  Filigree peacock crests &amp; pearl accents
+                </p>
+              </div>
+              <button
+                type="button"
+                class="collection-arrow js-open-piece"
+                data-piece="after-dusk"
+                aria-label="Open After Dusk details"
+              >
+                ↗
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="collection-footer reveal">
+          <a href="#shop" class="text-link">
+            Browse by occasion
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · SHOP / CATEGORIES -->
+    <section class="categories section" id="shop">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-number reveal">03</div>
+
+          <div>
+            <span class="section-label reveal">CURATED EDITS</span>
+            <h2 class="section-title reveal">
+              Find your
+              <em>piece.</em>
+            </h2>
+          </div>
+        </div>
+
+        <div class="category-list">
+          <button
+            type="button"
+            class="category-row reveal js-open-enquiry"
+            data-enquiry-subject="Everyday Collection"
+            data-enquiry-note="Light, wearable silhouettes crafted for daily rituals."
+          >
+            <span class="category-number">01</span>
+            <span class="category-main">
+              <span class="category-name">Everyday</span>
+              <span class="category-description">
+                Quiet pieces for every day.
+              </span>
+            </span>
+            <span class="category-arrow" aria-hidden="true">↗</span>
+          </button>
+
+          <button
+            type="button"
+            class="category-row reveal js-open-enquiry"
+            data-enquiry-subject="Festive Edit"
+            data-enquiry-note="Luminous stones and heirloom textures for celebrations."
+          >
+            <span class="category-number">02</span>
+            <span class="category-main">
+              <span class="category-name">Festive</span>
+              <span class="category-description">
+                A little more light.
+              </span>
+            </span>
+            <span class="category-arrow" aria-hidden="true">↗</span>
+          </button>
+
+          <button
+            type="button"
+            class="category-row reveal js-open-enquiry"
+            data-enquiry-subject="Bridal Trousseau"
+            data-enquiry-note="Statement sets curated for weddings and timeless keepsakes."
+          >
+            <span class="category-number">03</span>
+            <span class="category-main">
+              <span class="category-name">Bridal</span>
+              <span class="category-description">
+                For beginnings worth remembering.
+              </span>
+            </span>
+            <span class="category-arrow" aria-hidden="true">↗</span>
+          </button>
+
+          <button
+            type="button"
+            class="category-row reveal js-open-enquiry"
+            data-enquiry-subject="Bespoke Commission"
+            data-enquiry-note="Custom proportions, stone pairings, and personalised detailing."
+          >
+            <span class="category-number">04</span>
+            <span class="category-main">
+              <span class="category-name">Bespoke</span>
+              <span class="category-description">
+                Made especially for you.
+              </span>
+            </span>
+            <span class="category-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · STORY -->
+    <section class="story section" id="story">
+      <div class="container story-grid">
+        <div class="story-image reveal">
+          <div class="story-image-inner">
+            <img
+              src="assets/images/craftsmanship.jpg"
+              alt="Artisan hands setting an emerald stone in jewellery"
+              loading="lazy"
+            />
+          </div>
+          <span class="image-caption">
+            The hands behind the piece · India
+          </span>
+        </div>
+
+        <div class="story-content">
+          <div class="section-number reveal">04</div>
+
+          <span class="section-label reveal">OUR STORY</span>
+
+          <h2 class="story-title reveal">
+            Rooted in
+            <em>tradition.</em>
+            Made for
+            <em>now.</em>
+          </h2>
+
+          <p class="story-text reveal">
+            New Collection was born from a simple idea — that jewellery can
+            carry heritage without looking backwards.
+          </p>
+
+          <p class="story-text reveal">
+            We work with skilled artisans in India, combining traditional
+            techniques with contemporary forms to create pieces that feel
+            personal, not precious.
+          </p>
+
+          <button
+            type="button"
+            class="text-link reveal js-open-article"
+            data-article="our-story"
+          >
+            Discover our story
+            <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee" aria-label="Brand ethos">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>MADE SLOWLY</span>
+          <span class="marquee-dot" aria-hidden="true">•</span>
+          <span>MADE IN INDIA</span>
+          <span class="marquee-dot" aria-hidden="true">•</span>
+          <span>MADE TO LAST</span>
+          <span class="marquee-dot" aria-hidden="true">•</span>
+          <span>QUIET HERITAGE</span>
+          <span class="marquee-dot" aria-hidden="true">•</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>MADE SLOWLY</span>
+          <span class="marquee-dot">•</span>
+          <span>MADE IN INDIA</span>
+          <span class="marquee-dot">•</span>
+          <span>MADE TO LAST</span>
+          <span class="marquee-dot">•</span>
+          <span>QUIET HERITAGE</span>
+          <span class="marquee-dot">•</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="quote-section">
+      <div class="container">
+        <div class="quote-mark reveal" aria-hidden="true">“</div>
+
+        <blockquote class="reveal">
+          The most beautiful things are often the ones
+          <em>you never forget.</em>
+        </blockquote>
+
+        <span class="quote-author reveal">— NEW COLLECTION SHOPPING</span>
+      </div>
+    </section>
+
+    <!-- 05 · JOURNAL -->
+    <section class="journal section" id="journal">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-number reveal">05</div>
+
+          <div>
+            <span class="section-label reveal">FROM THE JOURNAL</span>
+            <h2 class="section-title reveal">
+              Notes on
+              <em>beauty.</em>
+            </h2>
+          </div>
+        </div>
+
+        <div class="journal-grid">
+          <article class="journal-item reveal">
+            <button
+              type="button"
+              class="journal-image js-open-article"
+              data-article="renaissance"
+              aria-label="Read journal story: Why Indian jewellery is having a quiet renaissance"
+            >
+              <img
+                src="assets/images/journal.jpg"
+                alt="Woman wearing traditional gold necklace, jhumka, and ring in warm light"
+                loading="lazy"
+              />
+            </button>
+
+            <span class="journal-meta">CULTURE · 04.06.26</span>
+
+            <h3>
+              Why Indian jewellery is having a quiet renaissance.
+            </h3>
+
+            <button
+              type="button"
+              class="text-link js-open-article"
+              data-article="renaissance"
+            >
+              Read story
+              <span aria-hidden="true">↗</span>
+            </button>
+          </article>
+
+          <aside class="journal-text reveal">
+            <span class="journal-small-title">NOTES FROM THE ATELIER</span>
+
+            <p class="journal-note-quote">
+              “From the first sketch to the final polish, every New Collection
+              Shopping piece passes through many patient, careful hands.”
+            </p>
+
+            <button
+              type="button"
+              class="text-link js-open-article"
+              data-article="atelier"
+            >
+              Inside the atelier
+              <span aria-hidden="true">↗</span>
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM -->
+    <section class="instagram-section">
+      <div class="container">
+        <span class="instagram-handle reveal">@NEWCOLLECTIONSHOPPING</span>
+
+        <h2 class="instagram-title reveal">
+          Follow New Collection Shopping
+          <em>on Instagram.</em>
+        </h2>
+
+        <a
+          href="https://www.instagram.com/newcollectionshopping?stkn=MXhoMG1vdzB0OW9kNw%3D%3D"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="instagram-btn magnetic reveal"
+        >
+          Visit Instagram
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="contact-image">
+        <img
+          src="assets/images/bridal.jpg"
+          alt="New Collection Shopping bridal and heirloom jewellery"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="contact-overlay"></div>
+
+      <div class="contact-content">
+        <span class="contact-label reveal">BEGIN A CONVERSATION</span>
+
+        <h2 class="reveal">
+          Find something
+          <em>that feels like you.</em>
+        </h2>
+
+        <div class="contact-actions reveal">
+          <button
+            type="button"
+            class="contact-button magnetic js-open-enquiry"
+            data-enquiry-subject="Private Consultation"
+          >
+            Get in touch
+            <span aria-hidden="true">↗</span>
+          </button>
+
+          <a
+            href="mailto:hello@newcollectionshopping.com"
+            class="contact-email-link"
+          >
+            hello@newcollectionshopping.com
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo-wrap" aria-label="Back to top">
+            <img
+              src="assets/images/logo.png"
+              alt="New Collection Shopping"
+              class="footer-logo-img"
+            />
+          </a>
+          <div class="footer-logo">NEW COLLECTION SHOPPING</div>
+          <p>Jewellery with a quiet soul.</p>
+        </div>
+
+        <div class="footer-column">
+          <span>Explore</span>
+          <a href="#collection">Collection</a>
+          <a href="#shop">Shop</a>
+          <a href="#story">Our Story</a>
+          <a href="#craft">Film</a>
+          <a href="#journal">Journal</a>
+        </div>
+
+        <div class="footer-column">
+          <span>Connect</span>
+          <a
+            href="https://www.instagram.com/newcollectionshopping?stkn=MXhoMG1vdzB0OW9kNw%3D%3D"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Instagram
+          </a>
+          <a href="mailto:hello@newcollectionshopping.com">Email</a>
+          <button
+            type="button"
+            class="footer-link-btn js-open-enquiry"
+            data-enquiry-subject="General Enquiry"
+          >
+            Enquire
+          </button>
+        </div>
+      </div>
+
+      <!-- FREELANCE DESIGNER BUSINESS CARD -->
+      <section class="creator-card reveal" aria-label="Freelance Web Designer Business Card">
+        <div class="creator-card-identity">
+          <div class="creator-card-head">
+            <span class="creator-monogram" aria-hidden="true">RB</span>
+            <span class="creator-eyebrow">FREELANCE DESIGNER &amp; DEVELOPER</span>
+          </div>
+
+          <h2 class="creator-name">Rohan Suresh Badhe</h2>
+
+          <p class="creator-bio">
+            Designing minimal, responsive, and high-craft websites for brands,
+            boutiques, and growing businesses. Available for freelance projects.
+          </p>
+
+          <a
+            href="https://portfolio-ahis.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="creator-portfolio-link"
+          >
+            Explore Portfolio
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="creator-card-contacts">
+          <a href="tel:+917057338057" class="creator-contact-item">
+            <span class="creator-contact-label">Mobile</span>
+            <span class="creator-contact-value">+91 70573 38057</span>
+          </a>
+
+          <a
+            href="https://wa.me/917057338057?text=Hi%20Rohan%2C%20I%20saw%20your%20work%20and%20would%20love%20to%20discuss%20a%20website%20project."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="creator-contact-item"
+          >
+            <span class="creator-contact-label">WhatsApp</span>
+            <span class="creator-contact-value">Chat directly ↗</span>
+          </a>
+
+          <a href="mailto:rohanbadhe97@gmail.com" class="creator-contact-item">
+            <span class="creator-contact-label">Gmail</span>
+            <span class="creator-contact-value">rohanbadhe97@gmail.com</span>
+          </a>
+
+          <a
+            href="https://www.instagram.com/rohanbadhe_1806/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="creator-contact-item"
+          >
+            <span class="creator-contact-label">Instagram</span>
+            <span class="creator-contact-value">@rohanbadhe_806 ↗</span>
+          </a>
+        </div>
+      </section>
+
+      <div class="footer-bottom">
+        <span>© 2026 New Collection Shopping Jewels</span>
+        <span>Made in India</span>
+        <span>
+          Designed By
+          <a
+            href="https://portfolio-ahis.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Rohan Suresh Badhe
+          </a>.
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- EDITORIAL MODAL -->
+  <div
+    class="modal-backdrop"
+    id="siteModal"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="modalTitle"
+  >
+    <div class="modal-panel">
+      <button
+        type="button"
+        class="modal-close"
+        id="modalClose"
+        aria-label="Close modal"
+      >
+        ✕
+      </button>
+
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
