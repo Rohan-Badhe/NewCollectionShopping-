@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/images/favicon.png" alt="New Collection Shopping Monogram" width="88" height="88" />
+  <img src="assets/images/favicon.png" alt="New Collection Shopping Monogram" width="88" height="88" />
 
   <h1>NEW COLLECTION SHOPPING</h1>
 
@@ -11,7 +11,6 @@
   <p>
     Contemporary Indian jewellery inspired by heritage — crafted slowly, presented in a minimal editorial storefront.
   </p>
-  https://new-collection-shopp.vercel.app/
 
   <p>
     <img src="https://img.shields.io/badge/HTML5-Semantic-2a221b?style=flat-square" alt="HTML5" />
